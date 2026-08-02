@@ -2,12 +2,9 @@
 
 An interactive, responsive Rock Paper Scissors game built with vanilla HTML, CSS, and JavaScript. Play against an automated computer opponent with real-time score tracking and dynamic game status updates.
 
-## 📸 Screenshots & Preview
+## 📸 Project Screenshot
 
-![Rock Paper Scissors Banner](./image/rock-paper-scissors.jpg)
-
-*Game Interface:*
-![Gameplay Preview](./image/gameplay-preview.png)
+![Rock Paper Scissors Game Preview](./image/gameplay-preview.png)
 
 ## 🎮 Features
 * **Interactive Gameplay:** Play Rock, Paper, or Scissors against a pseudo-random computer opponent.
@@ -29,7 +26,7 @@ rock-paper-scissors-game/
 │   ├── rock.png
 │   ├── paper.jpeg
 │   ├── scissor.jpeg
-│   └── gameplay-preview.png   # (Optional) Add a screenshot of your working game
+│   └── gameplay-preview.png   # Your UI screenshot
 ├── index.html                 # Game interface markup
 ├── style.css                  # Page styling
 ├── app.js                     # Game logic & DOM interaction
